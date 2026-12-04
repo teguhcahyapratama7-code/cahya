@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cek Ganjil atau Genap</title>
+</head>
+<body>
+    <script>
+        var masukan = window.prompt("Masukan bilangan bulat:");
+
+        if (masukan != null) {
+          var angka = Number(masukan);
+          if (masukan.trim() == "" || Number.isNaN(angka)) {
+            window.alert("input bukan angka.");
+          } else if (!Number.isInteger(angka)) {
+            window.alert("Masukan bilangan bulat.");
+          } else if (angka % 2 == 0){
+            window.alert(angka + "adalah bilangan genap.");
+          } else {
+            window.alert(angka + "adalah bilangan ganjil.");
+          }
+        }
+    </script>
+    
+</body>
+</html>
